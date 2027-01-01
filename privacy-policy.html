@@ -139,15 +139,21 @@
     <p>本アプリは、不具合を直すために、アプリが落ちたり固まったりした時の不具合情報（エラーメッセージ、端末の機種、OSのバージョン、アプリのバージョンなど）を、米国の Functional Software, Inc. が提供する Sentry へ自動で送信します。送信は暗号化された通信で行われます。</p>
     <p>Sentry には IP アドレスを保存しない設定をしています。氏名・メールアドレスなどの個人情報は送信しません。広告や行動の追跡にも使いません。設定した周波数などの利用内容がこの仕組みで送られることもありません。</p>
 
+    <h3>地球儀の光と人数の表示について</h3>
+    <p>本アプリは、画面上の地球儀に「いま聴いている人」や「今日聴いた人」の人数とおおまかな場所の光を表示するため、端末のタイムゾーン設定（例：Asia/Tokyo など）から求めた都市レベルのおおまかな地域・丸めた緯度経度と、アプリを開くたびにランダムに作る一時的な番号（セッション番号）を、Supabase Inc. が提供する Supabase（サーバー所在地：東京リージョン / ap-northeast-1）へ暗号化された通信で送信します。</p>
+    <p>GPS などの精密な位置情報は一切取得しません。一時的な番号はアプリを閉じると消え、端末にも残りません。また、氏名・メールアドレス・IPアドレスなどの個人を特定できる情報は保存しません。</p>
+    <p>これらの情報は地球儀の光と人数の表示にのみ利用します。いま開いている状態のデータは数分間だけ保持され自動的に消去されます。1日ごとの合計人数は都市単位の集計値としてのみ保存され、個人と結びつく情報はありません。</p>
+
     <h3>第三者提供</h3>
-    <p>利用者の情報を第三者へ提供することはありません。ただし、不具合を直すために、上記の不具合情報を Sentry（Functional Software, Inc.）へ送信します。</p>
+    <p>利用者の情報を第三者へ提供することはありません。ただし、不具合を直すために上記の不具合情報を Sentry（Functional Software, Inc.）へ、地球儀の光と人数の表示のために上記のおおまかな地域情報・集計用データを Supabase（Supabase Inc.）へ送信します。</p>
 
     <h3>改定</h3>
     <p>本ポリシーは、必要に応じて改定することがあります。重要な変更がある場合は、このページでお知らせします。</p>
 
     <h3>Privacy Policy (Summary in English)</h3>
-    <p>This app generates tones on your device and plays them back. It does not use the microphone, does not record or store audio, and does not send any audio anywhere. Playback works fully offline. The app does not require an account and does not collect personal information such as names or email addresses. It does not access your location and shows no ads. Your in-app settings are stored only on your device.</p>
+    <p>This app generates tones on your device and plays them back. It does not use the microphone, does not record or store audio, and does not send any audio anywhere. Playback works fully offline. The app does not require an account and does not collect personal information such as names or email addresses. It does not use GPS or precise location and shows no ads. Your in-app settings are stored only on your device.</p>
     <p>To fix bugs, the app automatically sends crash and error diagnostics (such as error messages, device model, OS version and app version) to Sentry, a service provided by Functional Software, Inc., USA. This data is sent over an encrypted connection. IP addresses are not stored in Sentry. No personal information such as names or email addresses is sent, and the diagnostics are not used for advertising or tracking.</p>
+    <p>To display listener lights and counts on the globe, the app derives an approximate city-level area from your device's time-zone setting (not GPS) and generates a temporary random session number in memory that is not stored on your device after closing. This data is sent over an encrypted connection to Supabase (Supabase Inc., Tokyo region / ap-northeast-1) and is used only to display listener counts and city lights. Live presence data is kept for a few minutes and automatically removed; daily totals are stored only as aggregated counts per city with no personal information.</p>
     <p>Operator: 一般社団法人みんなの街（猫ポケ工場） / Minna no Machi, General Inc. Association (Nekopoke Factory), Japan. Contact: info@nekopoke.jp</p>
 
     <p>制定日：2027年1月1日</p>
